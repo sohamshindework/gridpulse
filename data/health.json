@@ -1,13 +1,12 @@
 {
-  "status": "partial",
-  "checkedAt": "2026-12-03T18:15:09.024638Z",
-  "errors": {
-    "US-CAISO": "Source request failed; cached published data is retained",
-    "US-ERCOT": "Source request failed; cached published data is retained",
-    "US-PJM": "Source request failed; cached published data is retained"
-  },
+  "status": "healthy",
+  "checkedAt": "2026-12-04T09:44:26.475451Z",
+  "errors": {},
   "updatedRegions": [
-    "DE"
+    "DE",
+    "US-CAISO",
+    "US-ERCOT",
+    "US-PJM"
   ],
   "policy": "Invalid regions quarantined; their last good archived measurements retained. No missing values filled."
 }
