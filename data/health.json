@@ -1,12 +1,13 @@
 {
-  "status": "healthy",
-  "checkedAt": "2026-12-05T01:50:50.463359Z",
-  "errors": {},
+  "status": "partial",
+  "checkedAt": "2026-12-05T10:47:47.682626Z",
+  "errors": {
+    "US-PJM": "Source interval gap over configured limit: US-PJM/demand_forecast//eia"
+  },
   "updatedRegions": [
     "DE",
     "US-CAISO",
-    "US-ERCOT",
-    "US-PJM"
+    "US-ERCOT"
   ],
   "policy": "Invalid regions quarantined; their last good archived measurements retained. No missing values filled."
 }
