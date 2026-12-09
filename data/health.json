@@ -1,10 +1,11 @@
 {
-  "status": "healthy",
-  "checkedAt": "2026-12-09T00:46:02.895702Z",
-  "errors": {},
+  "status": "partial",
+  "checkedAt": "2026-12-09T12:50:13.981474Z",
+  "errors": {
+    "US-CAISO": "Source interval gap over configured limit: US-CAISO/demand_forecast//eia"
+  },
   "updatedRegions": [
     "DE",
-    "US-CAISO",
     "US-ERCOT",
     "US-PJM"
   ],
