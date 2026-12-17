@@ -1,9 +1,10 @@
 {
-  "status": "healthy",
-  "checkedAt": "2026-12-17T13:12:50.866008Z",
-  "errors": {},
+  "status": "partial",
+  "checkedAt": "2026-12-17T18:28:35.090678Z",
+  "errors": {
+    "DE": "Source request failed; cached published data is retained"
+  },
   "updatedRegions": [
-    "DE",
     "US-CAISO",
     "US-ERCOT",
     "US-PJM"
